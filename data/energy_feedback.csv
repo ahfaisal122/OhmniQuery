@@ -1,0 +1,21 @@
+feedback_id,received_at,language,source_channel,raw_text
+FB0001,2026-01-05 15:40:00,en,field_report,"Transformer T-14 at the Bavaria substation tripped twice overnight. Suspected insulation fault. Crew dispatched, no customer outage but load was shed to the backup feeder."
+FB0002,2026-01-05 22:07:00,de,field_report,"Die Umspannstation in Nürnberg meldet wiederholt Überlast an Sammelschiene 3. Die Schutzrelais lösen korrekt aus, aber die Ursache ist noch unklar. Dringende Inspektion empfohlen."
+FB0003,2026-01-06 05:01:00,fr,field_report,"Le parc éolien offshore a perdu 40% de sa production pendant six heures à cause d'une panne du convertisseur. Le fournisseur a été contacté, réparation prévue jeudi."
+FB0004,2026-01-06 12:47:00,en,customer,Third power cut this month in our district. Extremely frustrating for a business that relies on refrigeration. We need a clear timeline for the grid upgrade you promised.
+FB0005,2026-01-06 19:17:00,de,customer,Sehr zufrieden mit dem neuen Smart-Meter-Portal. Die Verbrauchsdaten sind endlich transparent und die App funktioniert einwandfrei. Weiter so!
+FB0006,2026-01-07 02:15:00,fr,customer,La facturation est incompréhensible depuis le changement de tarif. J'ai appelé trois fois sans obtenir d'explication claire. Service client décevant.
+FB0007,2026-01-07 09:14:00,en,field_report,Solar inverter firmware update rolled out to 220 sites. 12 sites reported communication timeouts and had to be rolled back. Monitoring for the next 48 hours.
+FB0008,2026-01-07 16:08:00,de,field_report,Wartung an Turbine 7 abgeschlossen. Vibrationswerte wieder im Normbereich. Empfehlung: Sensorik in sechs Monaten erneut prüfen.
+FB0009,2026-01-07 23:47:00,fr,customer,Excellent accompagnement lors de l'installation de la borne de recharge. Le technicien était compétent et ponctuel. Je recommande vivement.
+FB0010,2026-01-08 06:06:00,en,customer,Voltage fluctuations are damaging my equipment. This has been ongoing for weeks and support keeps closing my tickets without a fix.
+FB0011,2026-01-08 13:43:00,de,field_report,"Netzfrequenz kurzzeitig auf 49,82 Hz gefallen nach Ausfall eines Gaskraftwerks. Reserveleistung automatisch aktiviert, Stabilität innerhalb von Sekunden wiederhergestellt."
+FB0012,2026-01-08 20:47:00,fr,field_report,Ligne haute tension endommagée par la tempête dans le secteur sud. Deux pylônes à remplacer. Rétablissement estimé sous 72 heures.
+FB0013,2026-01-09 03:57:00,en,customer,Switching to your green tariff was seamless and the savings are real. The dashboard showing my carbon footprint is a genuinely nice touch.
+FB0014,2026-01-09 10:34:00,de,customer,"Die Störungshotline ist nie erreichbar. Wenn der Strom ausfällt, braucht man sofort Hilfe, nicht 40 Minuten Warteschleife."
+FB0015,2026-01-09 17:05:00,fr,field_report,Batterie de stockage à Lyon opérationnelle. Capacité de 20 MWh confirmée lors des tests de charge. Intégration au réseau réussie.
+FB0016,2026-01-10 00:37:00,en,field_report,Wind curtailment event on the northern grid due to congestion. Estimated 850 MWh of generation lost. Recommend reviewing dispatch priority rules.
+FB0017,2026-01-10 07:27:00,de,field_report,Photovoltaik-Einspeisung übertrifft Prognose um 18% bei klarem Wetter. Netzbetreiber musste konventionelle Erzeugung kurzfristig zurückfahren.
+FB0018,2026-01-10 14:02:00,fr,customer,"Panne totale pendant la canicule, exactement quand la climatisation était vitale. Inacceptable pour un service essentiel."
+FB0019,2026-01-10 21:01:00,en,customer,"Your engineers restored power in under two hours during the storm. Impressive response, thank you to the whole crew."
+FB0020,2026-01-11 04:05:00,de,field_report,Ladeinfrastruktur an Autobahnraststätte A9 zu 95% ausgelastet. Erweiterung um vier Schnellladepunkte in Planung.
